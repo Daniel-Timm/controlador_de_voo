@@ -1,6 +1,7 @@
 #include <stdio.h>
 #include "bateria.h"
 
+
 int main(void) {
     int bateria = 0;
 
